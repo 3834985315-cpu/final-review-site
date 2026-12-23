@@ -1,0 +1,296 @@
+[
+  {
+    "id": "trees",
+    "courseId": "ds",
+    "title": "二叉树遍历与递归",
+    "chapter": "树与二叉树",
+    "type": "笔记",
+    "description": "按访问根节点的时机区分三种遍历，手算一棵四节点树。",
+    "tags": [
+      "二叉树",
+      "递归"
+    ],
+    "format": "md",
+    "path": "resources/ds/trees.md",
+    "url": null,
+    "term": "通用",
+    "author": "期末复习站",
+    "source": "本站原创示例",
+    "license": "允许学习、下载与分享，转载请注明来源",
+    "updatedAt": "2026-12-23",
+    "isExample": true
+  },
+  {
+    "id": "limits",
+    "courseId": "math",
+    "title": "极限与连续典型例题",
+    "chapter": "极限与连续",
+    "type": "练习",
+    "description": "通过有理化和因式分解计算两个未定式极限。",
+    "tags": [
+      "极限",
+      "连续"
+    ],
+    "format": "md",
+    "path": "resources/math/limits.md",
+    "url": null,
+    "term": "通用",
+    "author": "期末复习站",
+    "source": "本站原创示例",
+    "license": "允许学习、下载与分享，转载请注明来源",
+    "updatedAt": "2026-12-23",
+    "isExample": true
+  },
+  {
+    "id": "pointers",
+    "courseId": "cpp",
+    "title": "指针与数组基础示例",
+    "chapter": "指针与数组",
+    "type": "代码",
+    "description": "用指针依次读取数组元素，观察地址移动和解引用。",
+    "tags": [
+      "指针",
+      "数组"
+    ],
+    "format": "cpp",
+    "path": "resources/cpp/pointers.cpp",
+    "url": null,
+    "term": "通用",
+    "author": "期末复习站",
+    "source": "本站原创示例",
+    "license": "允许学习、下载与分享，转载请注明来源",
+    "updatedAt": "2026-12-23",
+    "isExample": true
+  },
+  {
+    "id": "motion",
+    "courseId": "physics",
+    "title": "质点运动学公式速查",
+    "chapter": "运动学",
+    "type": "公式",
+    "description": "对照速度、位移和时间，判断匀变速公式的使用条件。",
+    "tags": [
+      "力学",
+      "公式"
+    ],
+    "format": "md",
+    "path": "resources/physics/motion.md",
+    "url": null,
+    "term": "通用",
+    "author": "期末复习站",
+    "source": "本站原创示例",
+    "license": "允许学习、下载与分享，转载请注明来源",
+    "updatedAt": "2026-12-23",
+    "isExample": true
+  },
+  {
+    "id": "objects",
+    "courseId": "java",
+    "title": "面向对象三大特性",
+    "chapter": "类与对象",
+    "type": "笔记",
+    "description": "用账户和学生账户理解封装、继承与多态。",
+    "tags": [
+      "多态",
+      "继承"
+    ],
+    "format": "md",
+    "path": "resources/java/objects.md",
+    "url": null,
+    "term": "通用",
+    "author": "期末复习站",
+    "source": "本站原创示例",
+    "license": "允许学习、下载与分享，转载请注明来源",
+    "updatedAt": "2026-12-23",
+    "isExample": true
+  },
+  {
+    "id": "truth",
+    "courseId": "logic",
+    "title": "命题逻辑与真值表",
+    "chapter": "命题逻辑",
+    "type": "笔记",
+    "description": "用反例理解蕴含式和逆否命题。",
+    "tags": [
+      "逻辑",
+      "真值表"
+    ],
+    "format": "md",
+    "path": "resources/logic/truth.md",
+    "url": null,
+    "term": "通用",
+    "author": "期末复习站",
+    "source": "本站原创示例",
+    "license": "允许学习、下载与分享，转载请注明来源",
+    "updatedAt": "2026-12-23",
+    "isExample": true
+  },
+  {
+    "id": "stack",
+    "courseId": "ds",
+    "title": "栈与队列出入顺序",
+    "chapter": "栈与队列",
+    "type": "练习",
+    "description": "分清后进先出与先进先出。",
+    "tags": [
+      "栈",
+      "队列"
+    ],
+    "format": "md",
+    "path": "resources/ds/stack.md",
+    "url": null,
+    "term": "通用",
+    "author": "期末复习站",
+    "source": "本站原创示例",
+    "license": "允许学习、下载与分享，转载请注明来源",
+    "updatedAt": "2026-12-23",
+    "isExample": true
+  },
+  {
+    "id": "integral",
+    "courseId": "math",
+    "title": "定积分与换元法",
+    "chapter": "一元积分",
+    "type": "笔记",
+    "description": "用一个定积分说明换元后上下限的变化。",
+    "tags": [
+      "微积分",
+      "换元"
+    ],
+    "format": "md",
+    "path": "resources/math/integral.md",
+    "url": null,
+    "term": "通用",
+    "author": "期末复习站",
+    "source": "本站原创示例",
+    "license": "允许学习、下载与分享，转载请注明来源",
+    "updatedAt": "2026-12-23",
+    "isExample": true
+  },
+  {
+    "id": "reference",
+    "courseId": "cpp",
+    "title": "值传递与引用传递",
+    "chapter": "函数",
+    "type": "笔记",
+    "description": "比较两种参数如何影响调用者的变量。",
+    "tags": [
+      "引用",
+      "函数"
+    ],
+    "format": "md",
+    "path": "resources/cpp/reference.md",
+    "url": null,
+    "term": "通用",
+    "author": "期末复习站",
+    "source": "本站原创示例",
+    "license": "允许学习、下载与分享，转载请注明来源",
+    "updatedAt": "2026-12-23",
+    "isExample": true
+  },
+  {
+    "id": "loop",
+    "courseId": "java",
+    "title": "数组遍历与求和",
+    "chapter": "数组",
+    "type": "代码",
+    "description": "用增强 for 循环计算数组中正数之和。",
+    "tags": [
+      "数组",
+      "循环"
+    ],
+    "format": "java",
+    "path": "resources/java/loop.java",
+    "url": null,
+    "term": "通用",
+    "author": "期末复习站",
+    "source": "本站原创示例",
+    "license": "允许学习、下载与分享，转载请注明来源",
+    "updatedAt": "2026-12-23",
+    "isExample": true
+  },
+  {
+    "id": "sets",
+    "courseId": "logic",
+    "title": "集合运算与容斥原理",
+    "chapter": "集合",
+    "type": "公式",
+    "description": "从两个社团的重叠人数理解容斥。",
+    "tags": [
+      "集合",
+      "容斥"
+    ],
+    "format": "md",
+    "path": "resources/logic/sets.md",
+    "url": null,
+    "term": "通用",
+    "author": "期末复习站",
+    "source": "本站原创示例",
+    "license": "允许学习、下载与分享，转载请注明来源",
+    "updatedAt": "2026-12-23",
+    "isExample": true
+  },
+  {
+    "id": "energy",
+    "courseId": "physics",
+    "title": "机械能守恒练习与解析",
+    "chapter": "功与能",
+    "type": "解析",
+    "description": "从静止下滑的例子判断速度和高度的关系。",
+    "tags": [
+      "力学",
+      "能量"
+    ],
+    "format": "md",
+    "path": "resources/physics/energy.md",
+    "url": null,
+    "term": "通用",
+    "author": "期末复习站",
+    "source": "本站原创示例",
+    "license": "允许学习、下载与分享，转载请注明来源",
+    "updatedAt": "2026-12-23",
+    "isExample": true
+  },
+  {
+    "id": "search",
+    "courseId": "ds",
+    "title": "二分查找边界处理",
+    "chapter": "查找",
+    "type": "代码",
+    "description": "闭区间循环的终止条件和下标更新。",
+    "tags": [
+      "二分查找",
+      "数组"
+    ],
+    "format": "cpp",
+    "path": "resources/ds/search.cpp",
+    "url": null,
+    "term": "通用",
+    "author": "期末复习站",
+    "source": "本站原创示例",
+    "license": "允许学习、下载与分享，转载请注明来源",
+    "updatedAt": "2026-12-23",
+    "isExample": true
+  },
+  {
+    "id": "derivatives",
+    "courseId": "math",
+    "title": "复合函数求导公式",
+    "chapter": "一元微分",
+    "type": "公式",
+    "description": "链式法则的两层拆分。",
+    "tags": [
+      "微积分",
+      "导数"
+    ],
+    "format": "md",
+    "path": "resources/math/derivatives.md",
+    "url": null,
+    "term": "通用",
+    "author": "期末复习站",
+    "source": "本站原创示例",
+    "license": "允许学习、下载与分享，转载请注明来源",
+    "updatedAt": "2026-12-23",
+    "isExample": true
+  }
+]

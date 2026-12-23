@@ -1,0 +1,55 @@
+name: 贡献复习资料
+description: 提交有公开授权的原创笔记、题目或附件
+title: "[投稿] "
+body:
+  - type: markdown
+    attributes:
+      value: 投稿和附件一经提交即可公开查看。请先去除个人信息，禁止上传内部材料、未公开试卷、盗版书或付费题库。
+  - type: input
+    id: field0
+    attributes:
+      label: 适用课程和章节
+    validations:
+      required: true
+  - type: input
+    id: field1
+    attributes:
+      label: 资料标题
+    validations:
+      required: true
+  - type: input
+    id: field2
+    attributes:
+      label: 资料类型和文件格式
+    validations:
+      required: true
+  - type: textarea
+    id: field3
+    attributes:
+      label: 内容简介
+    validations:
+      required: true
+  - type: textarea
+    id: field4
+    attributes:
+      label: 作者和来源
+    validations:
+      required: true
+  - type: textarea
+    id: field5
+    attributes:
+      label: 原创声明或许可证明及允许的使用范围
+    validations:
+      required: true
+  - type: textarea
+    id: field6
+    attributes:
+      label: 公开附件或合法的 HTTPS 链接（可拖入文件）
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: 公开确认
+      options:
+        - label: 已移除个人信息，确认有权公开分享并授权本站收录。
+          required: true

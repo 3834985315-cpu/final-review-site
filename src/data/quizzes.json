@@ -1,0 +1,90 @@
+[
+  {
+    "resourceId": "trees",
+    "question": "先序遍历首先访问谁？",
+    "options": [
+      "左孩子",
+      "根节点",
+      "右孩子"
+    ],
+    "answer": 1,
+    "explanation": "先序依次访问根、左子树、右子树。"
+  },
+  {
+    "resourceId": "stack",
+    "question": "3、5、7 依次入栈，第一次出栈的值是？",
+    "options": [
+      "3",
+      "5",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "栈后进先出，7 位于栈顶。"
+  },
+  {
+    "resourceId": "limits",
+    "question": "x 趋于 2 时，(x² − 4)/(x − 2) 的极限是？",
+    "options": [
+      "0",
+      "2",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "约去非零因子 x − 2 后得到 x + 2。"
+  },
+  {
+    "resourceId": "derivatives",
+    "question": "sin(2x) 的导数是？",
+    "options": [
+      "cos(2x)",
+      "2cos(2x)",
+      "−2cos(2x)"
+    ],
+    "answer": 1,
+    "explanation": "链式法则要求乘以内层导数 2。"
+  },
+  {
+    "resourceId": "pointers",
+    "question": "int a[] = {2,5,8}，*(a+1) 等于多少？",
+    "options": [
+      "5",
+      "2",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "a+1 指向下标为 1 的第二个元素。"
+  },
+  {
+    "resourceId": "objects",
+    "question": "Java 用哪个关键字继承一个类？",
+    "options": [
+      "implements",
+      "extends",
+      "import"
+    ],
+    "answer": 1,
+    "explanation": "类继承使用 extends，实现接口使用 implements。"
+  },
+  {
+    "resourceId": "truth",
+    "question": "哪种情况使 p → q 为假？",
+    "options": [
+      "p 真 q 假",
+      "p 假 q 真",
+      "都为假"
+    ],
+    "answer": 0,
+    "explanation": "只有前件真且后件假时，蕴含为假。"
+  },
+  {
+    "resourceId": "motion",
+    "question": "初速度为零，加速度恒为 2 m/s²，3 秒后的速度是？",
+    "options": [
+      "3 m/s",
+      "9 m/s",
+      "6 m/s"
+    ],
+    "answer": 2,
+    "explanation": "v = v₀ + at = 0 + 2 × 3 = 6 m/s。"
+  }
+]

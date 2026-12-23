@@ -1,0 +1,11 @@
+// 在升序数组中查找任意一个目标位置，未找到时返回 -1。
+int findIndex(const int* a, int n, int key) {
+    int left = 0, right = n - 1;
+    while (left <= right) {
+        int mid = left + (right - left) / 2;
+        if (a[mid] == key) return mid;
+        if (a[mid] < key) left = mid + 1;
+        else right = mid - 1;
+    }
+    return -1;
+}

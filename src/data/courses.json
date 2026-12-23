@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ds",
+    "name": "数据结构",
+    "subject": "计算机"
+  },
+  {
+    "id": "math",
+    "name": "高等数学",
+    "subject": "数学"
+  },
+  {
+    "id": "cpp",
+    "name": "C/C++",
+    "subject": "计算机"
+  },
+  {
+    "id": "java",
+    "name": "Java",
+    "subject": "计算机"
+  },
+  {
+    "id": "logic",
+    "name": "离散数学",
+    "subject": "数学"
+  },
+  {
+    "id": "physics",
+    "name": "大学物理",
+    "subject": "物理"
+  }
+]
